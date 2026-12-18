@@ -1,0 +1,4 @@
+sentry-sdk>=3.1
+llama-cpp-python>=0.3
+huggingface_hub
+threadcoord @ git+https://github.com/0x-auth/thread-mathematics
